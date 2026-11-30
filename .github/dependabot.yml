@@ -34,6 +34,11 @@ updates:
     directory: /backend
     schedule:
       interval: weekly
+    ignore:
+      # Python minor bumps can outrun prebuilt wheels (e.g. httptools on 3.15),
+      # forcing a gcc build that the slim image lacks. Bump manually.
+      - dependency-name: python
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
 
   - package-ecosystem: terraform
     directory: /terraform
