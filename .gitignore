@@ -1,6 +1,27 @@
+# Python
 **/__pycache__/
-.coverage
 .venv/
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
 /target/
 
+# Secrets / env
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# OS
 .DS_Store
+
+# Claude Code (personal/local overrides)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# skill-creator: eval workspaces and packaged skills
+*-workspace/
+*.skill
