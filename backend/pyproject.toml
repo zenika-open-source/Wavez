@@ -15,7 +15,7 @@ dev = [
 ]
 api = [
     "fastapi>=0.115",
-    "uvicorn[standard]>=0.32",
+    "uvicorn[standard]>=0.58.0",
 ]
 
 [project.scripts]
